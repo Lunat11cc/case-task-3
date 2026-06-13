@@ -1,3 +1,4 @@
+/* Базовые стили для страницы */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -11,6 +12,7 @@ body {
     height: 100vh;
 }
 
+/* Контейнер слайдера */
 .slider {
     background: #1e293b;
     padding: 25px;
@@ -21,6 +23,7 @@ body {
     text-align: center;
 }
 
+/* Изображение в слайдере */
 .slider img {
     width: 100%;
     height: 320px;
@@ -30,6 +33,7 @@ body {
     border: 2px solid #334155;
 }
 
+/* Блок с кнопками */
 .controls {
     margin-top: 18px;
     display: flex;
@@ -37,6 +41,7 @@ body {
     gap: 12px;
 }
 
+/* Стили кнопок */
 .controls button {
     padding: 10px 22px;
     border: none;
@@ -48,10 +53,12 @@ body {
     transition: 0.2s;
 }
 
+/* Эффект при наведении на кнопку */
 .controls button:hover {
     opacity: 0.75;
 }
 
+/* Счетчик слайдов */
 #counter {
     margin-top: 12px;
     font-size: 14px;
